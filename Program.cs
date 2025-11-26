@@ -1,0 +1,10 @@
+﻿namespace basic_expense_tracker
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            
+        }
+    }
+}
